@@ -1,0 +1,344 @@
+{
+  "leads": [
+    {
+      "id": "lead-1",
+      "name": "Sarah Jenkins",
+      "email": "sarah.jenkins@techcorp.com",
+      "companyName": "TechCorp Solutions",
+      "website": "techcorpsolutions.com",
+      "role": "VP of Engineering",
+      "status": "Drafted",
+      "companyProfile": {
+        "companyName": "TechCorp Solutions",
+        "website": "techcorpsolutions.com",
+        "valueProposition": "Enterprise-grade cloud migration and multi-cloud optimization platform specializing in database failover latency reduction.",
+        "coreOfferings": [
+          "CloudMigration Engine",
+          "Real-time latents optimizer",
+          "Multi-cloud DR strategy consulting"
+        ],
+        "recentLaunchesOrNews": [
+          "Secured $45M Series C led by Index Ventures",
+          "Launched cloud cost reduction calculator with AI auto-governance"
+        ],
+        "targetAudience": "Fortune 500 infrastructure teams, CIOs, and platform lead directors."
+      },
+      "linkedInSummary": "Experienced engineering leader focusing on scalable distributed systems. Ex-Netflix infra manager. Enjoys system architecture optimization and building high-performing dev-ops cultures.",
+      "outreachDrafts": {
+        "step-1": {
+          "id": "draft-1782112957098-232",
+          "stepId": "step-1",
+          "subject": "question re: database latencies",
+          "body": "Hi Sarah,\n\nCongrats on the Series C. Managing database failover latency across multi-cloud environments is notoriously difficult.\n\nAt CloudFlow, we automate multi-cloud routing and database connection management to reduce latencies by 30-40% under surge traffic. Given your background managing Netflix's infrastructure, I thought our benchmarks might interest you.\n\nAre you open to a 5-minute sync this Thursday at 10:00 AM PST?\n\nBest,\n\nAlex Mercer",
+          "approved": false,
+          "scoreExplanation": "The email strictly adheres to all constraints. The subject line is exactly 4 words, natural, and open-ended. The entire email body is 70 words, well under the 125-word limit. It integrates specific research naturally, mentioning TechCorp's Series C, their database failover latency focus, and Sarah's ex-Netflix background without feeling forced. It maintains a consultative, peer-to-peer tone with zero marketing hype or AI-isms. The CTA is highly precise and low-friction, offering a 5-minute call at a specific day and time."
+        }
+      }
+    },
+    {
+      "id": "lead-2",
+      "name": "Michael Chang",
+      "email": "m.chang@apexretail.io",
+      "companyName": "Apex Retail Group",
+      "website": "apexretail.io",
+      "role": "Director of Logistics",
+      "status": "Researched",
+      "companyProfile": {
+        "companyName": "Apex Retail Group",
+        "website": "apexretail.io",
+        "valueProposition": "Next-generation omni-channel retail supply chain software and automated last-mile shipping coordinators.",
+        "coreOfferings": [
+          "Apex LastMile routing engine",
+          "OmniShip dashboard",
+          "Real-time inventory ledger"
+        ],
+        "recentLaunchesOrNews": [
+          "Partnership with DHL announced last month",
+          "Expanded regional warehouses in Ohio and Texas"
+        ],
+        "targetAudience": "E-commerce operations and supply chain logistics managers."
+      },
+      "linkedInSummary": "Heading supply strategy at Apex. 12+ years in regional logistics networks and routing optimization. Passionate about sustainable mileage solutions.",
+      "outreachDrafts": {
+        "step-1": {
+          "id": "draft-2-1",
+          "stepId": "step-1",
+          "subject": "Apex last-mile fulfillment speed",
+          "body": "Michael,\n\nYour new warehouse expansions in Ohio suggest major logistical scaling. \n\nWe optimize last-mile retail routing networks by dynamic sequencing. Our customers shorten regional fulfillment routes by an average of 18 miles per driver.\n\nCould we jump on a 10-minute call next Tuesday at 10 AM EST to review how Ohio-based dispatch centers are utilizing dynamic sorting?\n\nBest,\nAlex",
+          "approved": false,
+          "scoreExplanation": "Very high potential fit. Draft generated, pending manual validation."
+        }
+      }
+    },
+    {
+      "id": "lead-3",
+      "name": "Emily Vance",
+      "email": "evance@quillmedia.co",
+      "companyName": "Quill Media Co",
+      "website": "quillmedia.co",
+      "role": "Head of Growth",
+      "status": "New"
+    },
+    {
+      "id": "lead-1782114851410-0-336",
+      "name": "FENERMEKANÄ°K",
+      "email": "FENERMEKANÄ°K",
+      "companyName": "Unknown Company",
+      "website": "unknown.com",
+      "role": "250",
+      "status": "New"
+    },
+    {
+      "id": "lead-1782114851410-1-378",
+      "name": "montamo",
+      "email": "montamo",
+      "companyName": "Unknown Company",
+      "website": "unknown.com",
+      "role": "50",
+      "status": "New"
+    },
+    {
+      "id": "lead-1782114851410-2-177",
+      "name": "Daume Gruppe",
+      "email": "Daume Gruppe",
+      "companyName": "Unknown Company",
+      "website": "unknown.com",
+      "role": "77",
+      "status": "New"
+    },
+    {
+      "id": "lead-1782114851410-3-224",
+      "name": "WMS Underfloor HeatingÂ®",
+      "email": "WMS Underfloor HeatingÂ®",
+      "companyName": "Unknown Company",
+      "website": "unknown.com",
+      "role": "54",
+      "status": "New"
+    },
+    {
+      "id": "lead-1782114851410-4-615",
+      "name": "MEP Learnings",
+      "email": "MEP Learnings",
+      "companyName": "Unknown Company",
+      "website": "unknown.com",
+      "role": "2",
+      "status": "New"
+    },
+    {
+      "id": "lead-1782114851410-5-605",
+      "name": "Jones Engineering",
+      "email": "Jones Engineering",
+      "companyName": "Unknown Company",
+      "website": "unknown.com",
+      "role": "3900",
+      "status": "New"
+    },
+    {
+      "id": "lead-1782114851410-6-207",
+      "name": "B&I Contractors Inc.",
+      "email": "B&I Contractors",
+      "companyName": "Unknown Company",
+      "website": "unknown.com",
+      "role": "410",
+      "status": "New"
+    },
+    {
+      "id": "lead-1782114851410-7-253",
+      "name": "Soclima - VentilaÃ§Ã£o e Ar Condicionado",
+      "email": "Soclima",
+      "companyName": "Unknown Company",
+      "website": "unknown.com",
+      "role": "170",
+      "status": "New"
+    },
+    {
+      "id": "lead-1782114851410-8-535",
+      "name": "Bassett Mechanical",
+      "email": "Bassett Mechanical",
+      "companyName": "Unknown Company",
+      "website": "unknown.com",
+      "role": "310",
+      "status": "New"
+    },
+    {
+      "id": "lead-1782114851410-9-578",
+      "name": "Rasmussen Mechanical Services",
+      "email": "Rasmussen Mechanical Services",
+      "companyName": "Unknown Company",
+      "website": "unknown.com",
+      "role": "210",
+      "status": "New"
+    },
+    {
+      "id": "lead-1782114851410-10-566",
+      "name": "LIZ FRANCE THERMAL SOLUTIONS",
+      "email": "LIZ FRANCE THERMAL SOLUTIONS",
+      "companyName": "Unknown Company",
+      "website": "unknown.com",
+      "role": "65",
+      "status": "New"
+    },
+    {
+      "id": "lead-1782114851410-11-206",
+      "name": "Sensible Solutions",
+      "email": "Sensible Solutions",
+      "companyName": "Unknown Company",
+      "website": "unknown.com",
+      "role": "21",
+      "status": "New"
+    },
+    {
+      "id": "lead-1782114851410-12-700",
+      "name": "Enercare Inc.",
+      "email": "Enercare",
+      "companyName": "Unknown Company",
+      "website": "unknown.com",
+      "role": "1200",
+      "status": "New"
+    },
+    {
+      "id": "lead-1782114851410-13-824",
+      "name": "MERSCH & SCHMITZ Production S.Ã  r.l",
+      "email": "MERSCH & SCHMITZ Production S.Ã  r.l",
+      "companyName": "Unknown Company",
+      "website": "unknown.com",
+      "role": "170",
+      "status": "New"
+    },
+    {
+      "id": "lead-1782114851410-14-882",
+      "name": "Zentralverband SanitÃ¤r Heizung Klima (ZVSHK)",
+      "email": "Zentralverband SanitÃ¤r Heizung Klima",
+      "companyName": "Unknown Company",
+      "website": "unknown.com",
+      "role": "16",
+      "status": "New"
+    },
+    {
+      "id": "lead-1782114851410-15-167",
+      "name": "Western Allied Mechanical",
+      "email": "Western Allied Mechanical",
+      "companyName": "Unknown Company",
+      "website": "unknown.com",
+      "role": "180",
+      "status": "New"
+    },
+    {
+      "id": "lead-1782114851410-16-415",
+      "name": "Premier_mep",
+      "email": "Premier_mep",
+      "companyName": "Unknown Company",
+      "website": "unknown.com",
+      "role": "14",
+      "status": "New"
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "camp-1",
+      "name": "High-Value Cloud Infra Campaign",
+      "status": "Active",
+      "steps": [
+        {
+          "id": "step-1",
+          "day": 1,
+          "subjectTemplate": "question re: database latencies",
+          "bodyTemplate": "Hi {name},\n\nI saw {company_name}'s recent operations. Navigating high-scale infrastructure performance is notoriously tough, especially when optimizing database latencies.\n\nWe work with {role}s like you to reduce lag by up to 30% through automated cache routing.\n\nAre you open to a 5-minute sync this Thursday around 10am PST to review our benchmark?\n\nBest,\n{sender_name}",
+          "type": "email"
+        },
+        {
+          "id": "step-2",
+          "day": 4,
+          "subjectTemplate": "quick bump re latency diagnostics",
+          "bodyTemplate": "Hey {name},\n\nI wanted to see if reducing query latencies is a priority at {company_name} this quarter.\n\nWe recently helped an engineering team decrease replication delays by 40% in under a week.\n\nLet me know if we can coordinate a quick look this afternoon.\n\nCheers,\n{sender_name}",
+          "type": "email"
+        }
+      ],
+      "leadsCount": 3,
+      "activeLeadsCount": 2,
+      "createdAt": "2026-06-15T12:00:00Z"
+    }
+  ],
+  "inboundEmails": [
+    {
+      "id": "inbound-1",
+      "leadId": "lead-1",
+      "senderName": "Sarah Jenkins",
+      "senderEmail": "sarah.jenkins@techcorp.com",
+      "subject": "Re: quick question re database latencies",
+      "snippet": "This is interesting. Let's chat next Tuesday at 2 PM PST instead. Send me an invite.",
+      "body": "Alex,\n\nThanks for reaching out. Yes, cloud cost governance and latency are top priorities for us after our Index round. Wednesday doesn't work, but I have a slot next Tuesday at 2 PM PST. Can you send an invite?\n\nThanks,\nSarah",
+      "receivedAt": "2026-06-21T09:12:00Z",
+      "sentiment": "Interested",
+      "extractedDetails": {
+        "meetingTime": "Next Tuesday at 2:00 PM PST",
+        "confidence": 0.95
+      }
+    },
+    {
+      "id": "inbound-2",
+      "senderName": "David Miller",
+      "senderEmail": "david.m@scopetech.org",
+      "subject": "Unsubscribe",
+      "snippet": "Please remove me from this list and stop emailing me.",
+      "body": "Please stop sending emails to david.m@scopetech.org. Remove me immediately.",
+      "receivedAt": "2026-06-20T14:35:00Z",
+      "sentiment": "Unsubscribe",
+      "extractedDetails": {
+        "objection": "Wants to be removed",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "inbound-3",
+      "senderName": "Elena Rostova",
+      "senderEmail": "eugene.r@globalship.com",
+      "subject": "Re: Global logistics dynamic optimizer",
+      "snippet": "I am not the right person for this. Try reaching out to Eugene Vladic, our Operations Lead.",
+      "body": "Hello Alex,\n\nI do not manage shipping lines or warehouses here. You should contact Eugene Vladic, our Operations Lead, at eugene.vladic@globalship.com.\n\nBest regards,\nElena Rostova",
+      "receivedAt": "2026-06-19T11:05:00Z",
+      "sentiment": "Not Interested",
+      "extractedDetails": {
+        "objection": "Not the correct functional owner",
+        "alternativeContact": "Eugene Vladic (eugene.vladic@globalship.com)",
+        "confidence": 0.88
+      }
+    }
+  ],
+  "emailLogs": [
+    {
+      "id": "log-1",
+      "leadId": "lead-1",
+      "leadName": "Sarah Jenkins",
+      "leadEmail": "sarah.jenkins@techcorp.com",
+      "stepId": "step-1",
+      "subject": "quick question re database latencies",
+      "body": "Sarah,\n\nI saw TechCorp's Index-led Series C announcement—congratulations. Navigating enterprise cloud migrations with strict database latencies is complex.\n\nOur optimizer helps VP-level infrastructure teams reduce query latency by 32% with zero configuration. \n\nAre you open to a brief chat this Wednesday at 2 PM PST to review a 5-minute latency diagnostic comparison?\n\nBest,\nAlex",
+      "sentAt": "2026-06-20T08:00:00Z",
+      "status": "Replied"
+    },
+    {
+      "id": "log-2",
+      "leadId": "lead-2",
+      "leadName": "Michael Chang",
+      "leadEmail": "m.chang@apexretail.io",
+      "stepId": "step-1",
+      "subject": "Apex last-mile fulfillment speed",
+      "body": "Michael,\n\nYour new warehouse expansions in Ohio suggest major logistical scaling. \n\nWe optimize last-mile retail routing networks by dynamic sequencing. Our customers shorten regional fulfillment routes by an average of 18 miles per driver.\n\nCould we jump on a 10-minute call next Tuesday at 10 AM EST to review how Ohio-based dispatch centers are utilizing dynamic sorting?\n\nBest,\nAlex",
+      "sentAt": "2026-06-21T08:30:00Z",
+      "status": "Opened"
+    }
+  ],
+  "settings": {
+    "senderName": "Alex Mercer",
+    "senderEmail": "alex@cloudflow.co",
+    "senderCompany": "CloudFlow latency labs",
+    "senderRole": "Lead solutions engineer",
+    "senderProductOffering": "CloudFlow latency diagnostic accelerator",
+    "senderValueProp": "Automating multi-cloud routing optimization and database connection management to slash latencies by 30-40% under surge traffic.",
+    "googleOAuthConnected": true,
+    "outlookOAuthConnected": false,
+    "senderICP": "Mid-sized SaaS providers and growing e-commerce platforms experiencing query delay surge issues during peak user load intervals.",
+    "senderServicesDoc": "CloudFlow Latency Diagnostics Suite:\n1. Real-time Multi-cloud Route Analysis: Inspect DNS routing to identify transit latency hotspots.\n2. Database Connection Pooling: Streamline pool sizes dynamic resizing to avoid thread allocation delays.\n3. Automatic Replication Diagnostic: Continuously check replica synch lags and issue alerts."
+  }
+}

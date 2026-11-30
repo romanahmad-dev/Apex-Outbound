@@ -1,0 +1,6 @@
+{
+  "name": "AI Cold Email & Business Research Engine",
+  "description": "An automated system to perform deep company research, analyze incoming emails, classify sentiments, and draft hyper-personalized, high-converting cold outreach campaigns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
